@@ -4,7 +4,9 @@ import ProjectCard from './components/ProjectCard'
 import type { ProjectData } from './types'
 import Header from './components/Header'
 import Sidebar from './components/Sidebar'
-/* import ItemsPage from './pages/ItemsPage'*/
+import AboutMe from './components/AboutMe'
+import PhotosPage from './pages/PhotosPage'
+import ScrollToTop from './components/ScrollToTop'
 
 export default function App() {
   const [projects, setProjects] = useState<ProjectData[] | null>(null)
@@ -23,6 +25,7 @@ export default function App() {
 
   return (
     <> 
+      <ScrollToTop />
       <Routes>
         <Route
           path="/"
@@ -31,20 +34,35 @@ export default function App() {
               <Header />
               <Sidebar />
               <main>
+                <AboutMe/>
                 {error ? (
                   <p>Error: could not load projects.</p>
                 ) : projects ? (
-                  <div className="project-container">
-                  {projects?.map(project => (
-                    <ProjectCard key={project.id} {...project} />
-                  ))}
-                </div>
-                ) : (
+                  <section className="projects">
+                    <h2>Projects</h2>
+                    <h3>Click cards for more information</h3>
+                    <div className="project-container">
+                      {projects?.map(project => (
+                        <ProjectCard key={project.id} {...project} />
+                      ))}
+                    </div>
+                  </section>
+                  ) : (
                   <p>Loading…</p>
                 )}
               </main>
-            </>
-          }
+            </>}
+        />
+        <Route
+          path="/photography-portfolio"
+          element={
+            <>
+              <Header />
+              <Sidebar />
+              <main>
+                <PhotosPage />
+              </main>
+            </>}
         />
         {/* <Route path="/:itemName" element={<ItemsPage inventory={inventory} />} /> */}
       </Routes>

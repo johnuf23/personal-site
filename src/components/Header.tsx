@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+
 export default function Header(){
     return(
         <>
@@ -6,6 +8,10 @@ export default function Header(){
             </a>
             <header id="top">
                 <h1>John Ficek</h1>
+                <nav>
+                    <Link to="/" className="nav-button">Home</Link>
+                    <Link to="/contact" className="contact-button">Contact</Link>
+                </nav>
             </header>
         </>
     )
