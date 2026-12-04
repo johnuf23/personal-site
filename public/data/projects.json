@@ -1,0 +1,28 @@
+{
+    "projects": [
+        {
+            "id": 0,
+            "name": "Make This Jumpshot or the World Explodes",
+            "description": "temp",
+            "image": "/images/banana.jpg"
+        },
+        {
+            "id": 1,
+            "name": "Personal Site",
+            "description": "temp1",
+            "image": "/images/banana.jpg"
+        },
+        {
+            "id": 2,
+            "name": "Vintage Story Mod",
+            "description": "temp1",
+            "image": "/images/banana.jpg"
+        },
+        {
+            "id": 3,
+            "name": "Photography Portfolio",
+            "description": "temp1",
+            "image": "/images/banana.jpg"
+        }
+    ]
+}
