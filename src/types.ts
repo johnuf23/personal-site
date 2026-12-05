@@ -5,3 +5,11 @@ export interface ProjectData{
     description: string
     image: string
 }
+
+export interface PhotoData{
+    id: number
+    category: string 
+    description: string
+    image: string
+    alt: string
+}

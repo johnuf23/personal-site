@@ -1,0 +1,58 @@
+.sports-section, .misc-section{
+    display: grid;
+    max-width: 100%;
+    grid-template-columns: 1fr; 
+    justify-items: center;
+    align-items: center;    
+    width: 100%;                  
+    column-gap: 3rem;
+    row-gap: 0.25rem;
+    margin: 0 auto;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding-bottom: 5%;
+}
+
+.sports-section h2, .misc-section h2{
+    grid-column: 1 / -1;   /* heading spans both columns */
+    text-align: center;
+    font-size: 200%;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
+}
+
+.sports-section{
+    border: 4mm ridge #acffd1;
+    background: #e8fff3;
+}
+
+.misc-section {
+    border: 4mm ridge #e9bbff;
+    background: #f4ddff;
+}
+
+.photo{
+    display: flex;
+    width: 70%;
+    margin-bottom: 2%;
+    flex-direction: column;
+    align-items: center;
+    height: auto;
+    max-width: none;
+    box-sizing: border-box;
+    padding: 14px;
+    border-radius: 2%;
+    box-shadow: -4px 4px 5px 1px #575757;
+    background-color: white;
+}
+
+.photo img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.photo figcaption{
+    margin-top: 10px;
+    text-align: center;
+    font-size: 1rem;
+}

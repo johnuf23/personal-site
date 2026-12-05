@@ -7,6 +7,8 @@ import Sidebar from './components/Sidebar'
 import AboutMe from './components/AboutMe'
 import PhotosPage from './pages/PhotosPage'
 import ScrollToTop from './components/ScrollToTop'
+import JumpshotPage from './pages/JumpshotPage'
+import VSPage from './pages/VSPage'
 
 export default function App() {
   const [projects, setProjects] = useState<ProjectData[] | null>(null)
@@ -50,6 +52,28 @@ export default function App() {
                   ) : (
                   <p>Loading…</p>
                 )}
+              </main>
+            </>}
+        />
+        <Route
+          path="/jumpshot"
+          element={
+            <>
+              <Header />
+              <Sidebar />
+              <main>
+                <JumpshotPage />
+              </main>
+            </>}
+        />
+        <Route
+          path="/vintage-story-mod"
+          element={
+            <>
+              <Header />
+              <Sidebar />
+              <main>
+                <VSPage />
               </main>
             </>}
         />
