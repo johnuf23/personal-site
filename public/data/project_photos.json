@@ -1,0 +1,46 @@
+{
+    "photos": [
+        {
+            "id": 0,
+            "category": "jumpshot",
+            "description": "test",
+            "image": "./images/jumpshot/vs.png",
+            "alt": "image 0"
+        },
+        {
+            "id": 1,
+            "category": "jumpshot",
+            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "image": "./images/jumpshot/20260309_001.jpg",
+            "alt": "image 1"
+        },
+        {
+            "id": 2,
+            "category": "jumpshot",
+            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "image": "./images/jumpshot/20260309_002.jpg",
+            "alt": "image 2"
+        },
+        {
+            "id": 3,
+            "category": "vs",
+            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "image": "./images/vs/vs.png",
+            "alt": "image 3"
+        },
+        {
+            "id": 4,
+            "category": "vs",
+            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "image": "./images/vs/vs.png",
+            "alt": "image 3"
+        },
+        {
+            "id": 5,
+            "category": "vs",
+            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "image": "./images/vs/vs.png",
+            "alt": "image 3"
+        }
+    ]
+}

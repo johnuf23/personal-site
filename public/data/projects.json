@@ -4,21 +4,21 @@
             "id": 0,
             "name": "Make This Jumpshot or the World Explodes",
             "url": "jumpshot",
-            "description": "A 3D web game written in C# using the Unity Engine. Make clutch shots at high stakes.",
+            "description": "A 3D web game written in C# using the Unity Engine. Make clutch shots at high stakes. Hosted on itch.io",
             "image": "./images/itchio_gameicon.jpg"
         },
         {
             "id": 1,
             "name": "Personal Site",
             "url": "",
-            "description": "This Website! A personal portfolio built with React, TypeScript, and Vite, hosted on Cloudflare. It uses React Router for navigation, loads data from JSON into these dynamic project cards, and utilizes CSS Grid, Flexbox, and container queries for a layout that adapts across screen sizes."
+            "description": "This website! A personal portfolio built with React, TypeScript, and Vite, hosted on Cloudflare. Uses React Router for navigation, loads data from JSON into these dynamic project cards, and utilizes CSS Grid, Flexbox, and container queries for a layout that adapts across screen sizes."
         },
         {
             "id": 2,
             "name": "Vintage Story Mod",
             "url": "vintage-story-mod",
             "description": "A mod for the game Vintage Story written in C# utilizing the developers' custom API. Implements custom player classes with unique items, abilites, and attributes. Collaborating with one other developer.",
-            "image": "/images/vs.png"
+            "image": "/images/vs/vs.png"
         },
         {
             "id": 3,

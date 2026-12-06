@@ -9,7 +9,7 @@ export interface ProjectData{
 export interface PhotoData{
     id: number
     category: string 
-    description: string
+    description?: string
     image: string
     alt: string
 }
