@@ -3,44 +3,65 @@
         {
             "id": 0,
             "category": "jumpshot",
-            "description": "test",
-            "image": "./images/jumpshot/vs.png",
+            "description": "Title screen",
+            "image": "./images/jumpshot/title.png",
             "alt": "image 0"
         },
         {
             "id": 1,
             "category": "jumpshot",
-            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
-            "image": "./images/jumpshot/20260309_001.jpg",
+            "description": "Stakes selection",
+            "image": "./images/jumpshot/stakes.png",
             "alt": "image 1"
         },
         {
             "id": 2,
             "category": "jumpshot",
-            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
-            "image": "./images/jumpshot/20260309_002.jpg",
+            "description": "Preparing for a shot",
+            "image": "./images/jumpshot/gameplay1.png",
             "alt": "image 2"
+        },
+        {
+            "id": 6,
+            "category": "jumpshot",
+            "description": "Mid-air suspense",
+            "image": "./images/jumpshot/gameplay2.png",
+            "alt": "image 6"
+        },
+        {
+            "id": 7,
+            "category": "jumpshot",
+            "description": "",
+            "image": "./images/jumpshot/gameplay3.png",
+            "alt": "image 7"
+        },
+        {
+            "id": 8,
+            "category": "jumpshot",
+            "description": "mid-game results",
+            "image": "./images/jumpshot/results.png",
+            "alt": "image 8"
         },
         {
             "id": 3,
             "category": "vs",
-            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
+            "description": "temp image",
             "image": "./images/vs/vs.png",
             "alt": "image 3"
         },
         {
             "id": 4,
             "category": "vs",
-            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
-            "image": "./images/vs/vs.png",
-            "alt": "image 3"
+            "description": "temp image",
+            "image": "./images/vs/class.png",
+            "alt": "image 4"
         },
         {
             "id": 5,
             "category": "vs",
-            "description": "Players from left to right, numbers, what is happening, arena/city/state, date. Why/additional context.",
-            "image": "./images/vs/vs.png",
-            "alt": "image 3"
+            "description": "temp image",
+            "image": "./images/vs/magestaff.png",
+            "alt": "image 5"
         }
     ]
 }
