@@ -9,6 +9,7 @@ import PhotosPage from './pages/PhotosPage'
 import ScrollToTop from './components/ScrollToTop'
 import JumpshotPage from './pages/JumpshotPage'
 import VSPage from './pages/VSPage'
+import ContactPage from './pages/ContactPage'
 
 export default function App() {
   const [projects, setProjects] = useState<ProjectData[] | null>(null)
@@ -85,6 +86,17 @@ export default function App() {
               <Sidebar />
               <main>
                 <PhotosPage />
+              </main>
+            </>}
+        />
+        <Route
+          path="/contact"
+          element={
+            <>
+              <Header />
+              <Sidebar />
+              <main>
+                <ContactPage />
               </main>
             </>}
         />

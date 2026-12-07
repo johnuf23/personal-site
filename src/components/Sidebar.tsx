@@ -1,4 +1,5 @@
 import resumeUrl from '../assets/resume.pdf?url'
+import { Link } from 'react-router-dom'
 
 export default function SideBar(){
     return(
@@ -15,6 +16,9 @@ export default function SideBar(){
             <ul>
                 <li><a href="https://mangorang.itch.io/make-this-jumpshot-or-the-world-explodes" target="_blank">Make This Jumpshot or the World Explodes</a></li>
             </ul>
+            <p></p>
+            <h2>Photos</h2>
+                <Link to='photography-portfolio'>Portfolio</Link>
         </aside>
         </>
     )

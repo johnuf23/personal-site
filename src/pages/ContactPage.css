@@ -1,0 +1,17 @@
+.contact-section{
+    display: grid;
+    max-width: 100%;
+    grid-template-columns: 1fr;
+    justify-items: center;
+    align-items: center;    
+    width: 100%;                  
+    margin: 0 auto;
+}
+
+.contact-section h1{
+    grid-column: 1 / -1;   /* heading spans both columns */
+    text-align: center;
+    font-size: 200%;
+    text-shadow: 2px 2px 0 rgba(0, 0, 0, 0.25);
+    margin-bottom: 0px;
+}
