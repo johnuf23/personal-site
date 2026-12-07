@@ -26,3 +26,13 @@ The other pages for my programming projects are similarly laid out. Clicking on 
 The Photography Portfolio is similar but has multiple sections, one for each type of photo. Right now, I just have a sports section and a miscellaneous section but I will likely add more in the future. This page fetches data for each photo from the photos.json whenever the PhotosPage is loaded, where each photo implements a PhotoData interface. Each PhotoData comes with an id, a category, a description, and of course an image and alt. The PhotosPage filters each type of photo into a list based on its category from the json file and populates it by order of its id.
 
 Then, to make the visuals reusable, I made a PhotoFigure component that uses the PhotoData interface, where each photo automatically places its description just below it and within the white border.
+
+
+## Appearance
+
+If I make the window narrower, the images adjust their size automatically. The Header and Sidebar maintain their size and the contents of the Header reduce their gap until there's no more space. On the home page, the projects adapt to the size and will at minimum go to two projects per row. One notable bit of background CSS that I found online at https://www.gradientmagic.com/collection/subtlebg_light is this graph paper background on each card.
+
+
+## Hosting
+
+The site exists on my GitHub which is connected directly to Cloudflare. Every time I push a new change to main it builds & deploys automatically.
