@@ -18,7 +18,7 @@ export default function SideBar(){
             </ul>
             <p></p>
             <h2>Photos</h2>
-                <Link to='/photography-portfolio'>Portfolio</Link>
+                <nav><Link to='/photography-portfolio'>Portfolio</Link></nav>
         </aside>
         </>
     )
